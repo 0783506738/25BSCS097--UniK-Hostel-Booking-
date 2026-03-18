@@ -43,7 +43,7 @@ Go to: **http://localhost/unik_hostel/**
 ## 🔑 Default Login
 | Email              | Password  | Role  |
 |--------------------|-----------|-------|
-| admin@unik.ac.ug   | admin123  | Admin |
+| m.semuga@unik.ac.ug   | admin123  | Admin |
 | grace@unik.ac.ug   | admin123  | Warden|
 
 ---
